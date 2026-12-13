@@ -1,159 +1,248 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Matthew Webber's computer science ePortfolio, featuring software engineering, algorithms, databases, and a professional self-assessment.">
     <title>Matthew Webber | Computer Science ePortfolio</title>
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background-color: #f4f6f8;
-            color: #333;
-        }
-        header {
-            background-color: #17365d;
-            color: white;
-            text-align: center;
-            padding: 50px 20px;
-        }
-        main {
-            max-width: 900px;
-            margin: 30px auto;
-            padding: 20px;
-        }
-        section {
-            background: white;
-            padding: 25px;
-            margin-bottom: 20px;
-            border-radius: 8px;
-        }
-        h2 { color: #17365d; }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: Arial, sans-serif; margin: 0; background-color: #f4f6f8; color: #333; line-height: 1.65; }
+        header { background-color: #17365d; color: white; text-align: center; padding: 46px 20px; }
+        header h1 { margin: 0 0 8px; }
+        header p { margin: 4px 0; }
+        nav { background: #e5ebf2; border-bottom: 1px solid #cad5e2; }
+        nav ul { max-width: 1000px; margin: 0 auto; padding: 12px 16px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; list-style: none; }
+        nav a { font-weight: bold; color: #17365d; }
+        main { max-width: 900px; margin: 26px auto; padding: 0 16px 20px; }
+        section { background: white; padding: 25px; margin-bottom: 20px; border-radius: 8px; border: 1px solid #e1e6eb; scroll-margin-top: 16px; }
+        h2 { color: #17365d; margin-top: 0; line-height: 1.3; }
+        h3 { color: #17365d; margin-bottom: 8px; line-height: 1.4; }
+        a { color: #174b86; text-underline-offset: 3px; overflow-wrap: anywhere; }
+        a:focus-visible, summary:focus-visible { outline: 3px solid #175eaa; outline-offset: 4px; }
+        .intro { color: #4b5868; }
+        .project-links { padding-left: 22px; }
+        .project-links li { margin: 8px 0; }
+        details { border-top: 1px solid #e1e6eb; border-bottom: 1px solid #e1e6eb; padding: 14px 0; margin: 18px 0; }
+        summary { cursor: pointer; color: #17365d; font-weight: bold; }
+        .table-wrap { overflow-x: auto; }
+        table { border-collapse: collapse; width: 100%; font-size: .95rem; margin: 12px 0; }
+        caption { text-align: left; font-weight: bold; color: #17365d; padding: 0 0 8px; }
+        th, td { border: 1px solid #d6dfe9; padding: 9px 11px; text-align: left; }
+        th { background: #eaf0f6; color: #17365d; }
+        td.num { text-align: right; font-variant-numeric: tabular-nums; }
+        .note { border-left: 4px solid #a6b9ce; padding: 10px 14px; background: #f4f7fa; }
+        video { width: 100%; border-radius: 8px; background: #111; display: block; }
+        footer { text-align: center; color: #4b5868; padding: 8px 16px 30px; }
+        @media (max-width: 600px) { header { padding: 30px 15px; } section { padding: 18px; } nav ul { justify-content: flex-start; gap: 8px 15px; } }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     </style>
 </head>
-<body>
+<body id="top">
     <header>
         <h1>Matthew Webber</h1>
         <p>Computer Science ePortfolio</p>
         <p>Southern New Hampshire University</p>
     </header>
-
+    <nav aria-label="Portfolio navigation">
+        <ul>
+            <li><a href="#self-assessment">Self-Assessment</a></li>
+            <li><a href="#software">Software Engineering</a></li>
+            <li><a href="#algorithms">Algorithms</a></li>
+            <li><a href="#databases">Databases</a></li>
+            <li><a href="#code-review">Code Review</a></li>
+        </ul>
+    </nav>
     <main>
-        <section>
-            <h2>About Me</h2>
-            <p>
-                Welcome to my Computer Science ePortfolio.
-                This portfolio highlights my development
-                throughout the Computer Science program
-                at Southern New Hampshire University.
-            </p>
+        <section id="self-assessment">
+            <h2>Professional Self-Assessment</h2>
+            <p class="intro">Welcome to my Computer Science ePortfolio. This portfolio highlights my growth throughout the Computer Science program at Southern New Hampshire University.</p>
+            <h3>Introduction and Professional Growth</h3>
+            <p>Throughout my time at Southern New Hampshire University, I have developed a much better understanding of Computer Science and what goes into developing software. When I first started this program, I primarily thought of software development as writing code and getting a program to work. I now understand that developing reliable software also involves planning, testing, communication, security, documentation, and continued maintenance.</p>
+            <p>Completing my degree while serving on Active Duty in the United States Navy and balancing my family responsibilities has not always been easy. However, it has reinforced the importance of time management, adaptability, and perseverance. My military experience has provided me with leadership, teamwork, and problem-solving skills that I can now combine with the technical knowledge I have gained throughout this program. As I prepare for my eventual transition from military service, my goal is to pursue a career in technology where I can apply both my leadership experience and computer science education.</p>
+            <h3>Collaboration and Communication</h3>
+            <p>One of the most important skills I have developed throughout my military career is the ability to work with others to accomplish a common goal. Working in a maintenance environment requires clear communication, coordination, and the ability to explain technical information to individuals with different levels of experience. I have learned that many of these same principles apply to software development.</p>
+            <p>Throughout this program, I have practiced communicating technical information through discussion posts, project documentation, presentations, and code reviews. My CS 499 code review gave me an opportunity to explain the functionality of my existing projects, identify areas for improvement, and communicate my plans for enhancing them.</p>
+            <p>I also learned the importance of receiving and incorporating feedback. For example, my instructor recommended improving the reliability of my algorithm benchmark testing and documenting how to recreate a database index during a fresh installation. I incorporated both recommendations into my final artifacts. These experiences reinforced that collaboration and constructive feedback can lead to better technical decisions and more reliable software.</p>
+            <h3>Data Structures and Algorithms</h3>
+            <p>My understanding of data structures and algorithms has improved significantly throughout this program. I learned that getting the correct result is only one part of developing a solution. It is also important to consider how efficiently the solution operates and how it will perform as the amount of data increases.</p>
+            <p>For my Grazioso Salvare Animal Rescue Dashboard enhancement, I implemented and compared three ranking algorithms. These included a full priority queue, regular sorting, and an optimized top-k priority queue. I conducted repeated benchmark tests using datasets ranging from 100 to 50,000 records.</p>
+            <p>All 20 ranking verification checks passed, and the optimized priority queue performed best at 50,000 records in the saved benchmark results. This enhancement helped me understand the importance of evaluating different solutions, considering memory and performance trade-offs, and using actual testing results to support design decisions.</p>
+            <h3>Software Engineering and Databases</h3>
+            <p>Throughout my coursework, I have gained experience developing applications using Java, Python, JavaScript, and several development frameworks. I have also learned the importance of organizing code so that it is easier to understand, maintain, and test.</p>
+            <p>In CS 320, I gained experience using unit testing to verify application functionality. This helped me understand how testing can identify problems early in development and provide confidence when making changes to existing software.</p>
+            <p>For my CS 499 software engineering enhancement, I improved my Android Inventory Management Application by separating database operations into a repository class, improving input validation, and adding dynamic inventory status indicators. I completed seven successful functional checks to verify the application continued to work as intended.</p>
+            <p>My database enhancement focused on Travlr Getaways, a full-stack web application that uses MongoDB, Mongoose, Express, and Angular. I implemented schema validation, unique trip code indexing, search functionality, pagination, and improved API error handling. During database testing, the indexed lookup examined one document compared to five during a collection scan. Although the dataset was small, this demonstrated that the index reduced the number of documents MongoDB needed to examine.</p>
+            <p>These projects helped me understand how software architecture, application functionality, and database management work together to create reliable applications.</p>
+            <h3>Security</h3>
+            <p>Security is another area that I have learned to consider throughout the development process rather than treating it as an afterthought. My coursework in CS 305 introduced me to encryption, dependency analysis, secure communications, and identifying potential software vulnerabilities.</p>
+            <p>I applied these concepts throughout my capstone enhancements by improving input validation, removing hardcoded database credentials, using environment variables for sensitive information, and reviewing application dependencies. My Travlr Getaways project also incorporates JWT authentication to restrict administrative functionality and database constraints to prevent duplicate trip codes.</p>
+            <p>I recognize that security is an ongoing process. During my database enhancement, I identified four remaining critical dependency vulnerabilities and documented the need for MongoDB access controls before public deployment. Rather than ignoring these issues, I identified them as limitations that must be addressed before the application is suitable for production.</p>
+            <p>These experiences have helped me develop a stronger security mindset and understand my responsibility as a developer to protect information and anticipate potential vulnerabilities.</p>
+            <h3>Portfolio Overview</h3>
+            <p>The three artifacts included in my ePortfolio demonstrate different areas of my development throughout the Computer Science program.</p>
+            <p><strong><a href="#software">Software Design and Engineering – CS 360 Inventory Management Application:</a></strong> This artifact demonstrates my ability to improve software organization, maintainability, input validation, and application functionality.</p>
+            <p><strong><a href="#algorithms">Algorithms and Data Structures – CS 340 Grazioso Salvare Animal Rescue Dashboard:</a></strong> This artifact demonstrates my ability to implement algorithms, compare different approaches, conduct performance testing, and evaluate design trade-offs.</p>
+            <p><strong><a href="#databases">Databases – CS 465 Travlr Getaways:</a></strong> This artifact demonstrates my ability to improve database integrity, query functionality, application security, and database initialization documentation within a full-stack application.</p>
+            <p>Together, these artifacts demonstrate my ability to improve existing software rather than simply create applications from scratch. They also reflect my ability to troubleshoot problems, evaluate technical decisions, incorporate feedback, and communicate my work.</p>
+            <h3>Conclusion</h3>
+            <p>Completing the Computer Science program at Southern New Hampshire University has been a challenging but rewarding experience. I have gained technical skills that complement the leadership, communication, and problem-solving abilities I have developed throughout my Navy career.</p>
+            <p>Although I know there will always be more to learn in the technology field, I am more confident in my ability to approach unfamiliar problems, research potential solutions, and develop reliable software. My ePortfolio represents the progress I have made throughout this program and provides a foundation that I can continue building upon as I pursue my professional goals.</p>
+            <p><a href="Professional-Self-Assessment/CS499_Professional_Self_Assessment_Webber.docx">Download Professional Self-Assessment (Word)</a></p>
         </section>
-
-        <section>
+        <section id="projects">
             <h2>Featured Projects</h2>
-            <ul>
-                <li>
-                    <a href="https://github.com/mwebb54/mwebb54.github.io/tree/main/Software-Design-and-Engineering">
-                        Software Design and Engineering - CS 360 Inventory Application
-                    </a>
-                </li>
-                <li>
-                    <a href="#algorithms">
-                        Algorithms and Data Structures - CS 340 Animal Rescue Dashboard
-                    </a>
-                </li>
-                <li>Databases</li>
+            <ul class="project-links">
+                <li><a href="#software">Enhancement One – CS 360 Inventory Management Application</a></li>
+                <li><a href="#algorithms">Enhancement Two – CS 340 Animal Rescue Dashboard</a></li>
+                <li><a href="#databases">Enhancement Three – CS 465 Travlr Getaways</a></li>
             </ul>
+            <p>Each project includes original and enhanced code, a discussion of the improvements, and evidence of the skills demonstrated during CS 499.</p>
         </section>
-
-        <section>
-            <h2>Portfolio Goals</h2>
-            <p>
-                My goal is to demonstrate my skills in
-                software development, problem-solving,
-                database management, and secure coding
-                through improvements to previous projects.
-            </p>
-        </section>
-
-        <section id="algorithms">
-            <h2>Enhancement Two: Algorithms and Data Structures</h2>
-
-            <h3>Grazioso Salvare Animal Rescue Dashboard</h3>
-
-            <p>
-                This artifact was originally developed during
-                CS 340 Advanced Programming Concepts. The dashboard
-                uses Python, Dash, and MongoDB to display and filter
-                animal shelter records based on different rescue
-                categories.
-            </p>
-
-            <p>
-                For my CS 499 enhancement, I improved the dashboard
-                by implementing a scoring and ranking system that
-                identifies animals that best match the selected
-                rescue criteria. I also compared different
-                algorithms to determine which approach was most
-                efficient for returning the highest-ranked animals.
-            </p>
-
+        <section id="software">
+            <h2>Enhancement One: Software Design and Engineering</h2>
+            <h3>CS 360 Inventory Management Application</h3>
+            <p>Java · Android Studio · SQLite</p>
+            <h3>Artifact Description</h3>
+            <p>I originally created this inventory application during CS 360 Mobile Architecture and Programming. The app allows users to create an account, log in, add, view, edit, and delete inventory items. The original project also included an optional low-inventory SMS feature.</p>
             <h3>Enhancement Highlights</h3>
             <ul>
-                <li>Implemented animal suitability scoring.</li>
-                <li>Added a Top 5 animal ranking feature.</li>
-                <li>Added a Suitability Score column to the dashboard.</li>
-                <li>Implemented and compared three ranking algorithms.</li>
-                <li>Implemented an optimized top-k priority queue.</li>
-                <li>Performed benchmark testing with datasets ranging
-                    from 100 to 50,000 records.</li>
-                <li>Improved code organization by separating ranking
-                    logic into its own Python module.</li>
-                <li>Removed hardcoded database credentials.</li>
+                <li>Separated SQLite create, read, update, and delete operations into an InventoryRepository class.</li>
+                <li>Added LOW STOCK and IN STOCK indicators based on an adjustable threshold.</li>
+                <li>Refreshed inventory status when returning from settings.</li>
+                <li>Rejected invalid quantities while preserving zero as a valid out-of-stock amount.</li>
+                <li>Kept add and edit dialogs open when input errors occur.</li>
+                <li>Completed seven successful functional checks.</li>
             </ul>
-
+            <details open>
+                <summary>Enhancement narrative – web version</summary>
+                <h3>Why I Selected the Artifact</h3>
+                <p>I chose this project because it was already working, but its code could be better organized and its inventory information could be more useful. Moving the database operations out of InventoryActivity and into a repository separated the interface from the data access logic. The stock status labels also gave users information directly in the inventory list instead of relying solely on an optional SMS warning.</p>
+                <h3>Learning, Testing, and Challenges</h3>
+                <p>Moving the database methods required updating the activity one function at a time and checking that existing inventory operations continued to work. I learned that refactoring a working program requires careful testing. I also improved the way the app handles invalid input so the user can correct an entry instead of accidentally storing an incorrect quantity. Seven functional checks passed.</p>
+                <h3>Course Outcomes</h3>
+                <p>This enhancement supports outcomes three and four through object-oriented design, separation of responsibilities, and iterative testing. Input validation supports outcome five by reducing the risk of invalid data. The narrative and comparison of the original and enhanced code support outcome two through clear technical documentation. Collaboration is also addressed across the portfolio through the code review and instructor feedback.</p>
+            </details>
             <h3>Artifact Files</h3>
-            <ul>
-                <li>
-                    <a href="Algorithms-and-Data-Structures/CS499_Milestone3_Submission_Webber.zip">
-                        Download Original and Enhanced Artifacts (ZIP)
-                    </a>
-                </li>
-                <li>
-                    <a href="Algorithms-and-Data-Structures/CS499_Milestone_Three_Enhancement_Two_Narrative_Webber.docx">
-                        Download Enhancement Two Narrative (Word)
-                    </a>
-                </li>
-                <li>
-                    <a href="https://github.com/mwebb54/mwebb54.github.io/tree/main/Algorithms-and-Data-Structures">
-                        View Enhancement Two GitHub Repository Folder
-                    </a>
-                </li>
+            <ul class="project-links">
+                <li><a href="Software-Design-and-Engineering/CS360_Original_InventoryApp_Clean.zip">Download Original Inventory Application (ZIP)</a></li>
+                <li><a href="Software-Design-and-Engineering/CS360_Enhanced_InventoryApp_Clean.zip">Download Enhanced Inventory Application (ZIP)</a></li>
+                <li><a href="https://github.com/mwebb54/mwebb54.github.io/tree/main/Software-Design-and-Engineering">View Enhancement One files and Word narrative on GitHub</a></li>
             </ul>
         </section>
-
+        <section id="algorithms">
+            <h2>Enhancement Two: Algorithms and Data Structures</h2>
+            <h3>Grazioso Salvare Animal Rescue Dashboard</h3>
+            <p>Python · Dash · MongoDB</p>
+            <h3>Artifact Description</h3>
+            <p>This artifact was originally developed during CS 340 Advanced Programming Concepts. The original dashboard displays and filters animal shelter records by rescue category and includes a table, breed chart, and map.</p>
+            <h3>Enhancement Highlights</h3>
+            <ul>
+                <li>Implemented animal suitability scoring and Top 5 ranking.</li>
+                <li>Added a Suitability Score column to the dashboard.</li>
+                <li>Compared a full priority queue, full sorting, and an optimized top-k priority queue.</li>
+                <li>Separated ranking logic into its own Python module.</li>
+                <li>Updated map logic to use column names and removed hardcoded database credentials from the enhanced code.</li>
+                <li>Repeated benchmarks across datasets from 100 to 50,000 records.</li>
+            </ul>
+            <details open>
+                <summary>Enhancement narrative – web version</summary>
+                <h3>Why I Selected the Artifact</h3>
+                <p>The original dashboard helped users narrow down records but did not rank the strongest matches. I wanted it to provide more useful results by assigning example suitability scores based on rescue-related breeds and age ranges. These scores are for demonstrating the algorithm and are not professional evaluations of an animal's rescue ability.</p>
+                <h3>Algorithms and Design Trade-offs</h3>
+                <p>I compared three ways to identify the highest-scoring animals: a full priority queue, sorting the full list, and an optimized priority queue that retains only the requested number of candidates. The enhanced dashboard uses the optimized approach. With n records and k requested results, maintaining the top-k heap takes O(n log k) time for k greater than one and O(k) extra ranking space. This makes it a practical choice when the user only needs a small number of matches.</p>
+                <h3>Repeated Performance Testing</h3>
+                <p>Based on instructor feedback, I updated the benchmark to perform five runs for each dataset size. Each algorithm used the same generated records, a fixed random seed of 42, the water rescue category, and a Top 5 limit. The execution order was rotated to reduce potential timing bias.</p>
+                <div class="table-wrap" role="region" aria-label="Benchmark results" tabindex="0">
+                    <table>
+                        <caption>Average execution time across five runs (seconds)</caption>
+                        <thead><tr><th scope="col">Records</th><th scope="col">Full heap</th><th scope="col">Sorting</th><th scope="col">Top-k heap</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">100</th><td class="num">0.000250</td><td class="num">0.000115</td><td class="num">0.000115</td></tr>
+                            <tr><th scope="row">1,000</th><td class="num">0.001067</td><td class="num">0.001106</td><td class="num">0.001077</td></tr>
+                            <tr><th scope="row">10,000</th><td class="num">0.011013</td><td class="num">0.010875</td><td class="num">0.010513</td></tr>
+                            <tr><th scope="row">50,000</th><td class="num">0.071616</td><td class="num">0.070108</td><td class="num">0.059692</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>At 50,000 records, the optimized method had an average execution time approximately 16.65% lower than the full heap and 14.86% lower than sorting. All 20 ranking equivalence checks passed across 60 timed algorithm executions. The optimized method was not the fastest at every dataset size, and timing depends on the workload and testing environment. The enhanced artifact includes the saved benchmark output.</p>
+                <h3>Learning, Challenges, and Course Outcomes</h3>
+                <p>Getting the older project running again involved updating from JupyterDash to Dash, reconnecting MongoDB, importing the shelter dataset, and correcting a map callback. Separating the ranking logic made testing easier. Instructor feedback helped me understand why repeated testing and correctness checks provide stronger evidence than one performance measurement.</p>
+                <p>This enhancement supports outcome three through algorithm evaluation and trade-offs, outcome four through implementation and testing, and outcome two through documentation. Incorporating feedback supports outcome one, and removing hardcoded credentials supports outcome five. I learned to evaluate a solution instead of assuming that a working feature is automatically the most efficient choice.</p>
+            </details>
+            <h3>Artifact Files</h3>
+            <ul class="project-links">
+                <li><a href="Algorithms-and-Data-Structures/CS499_Milestone3_Submission_Webber.zip">Download Original and Enhanced Artifacts (ZIP)</a></li>
+                <li><a href="Algorithms-and-Data-Structures/CS499_Milestone_Three_Enhancement_Two_Narrative_Webber.docx">Download Enhancement Two Narrative (Word)</a></li>
+                <li><a href="https://github.com/mwebb54/mwebb54.github.io/tree/main/Algorithms-and-Data-Structures">View Enhancement Two files on GitHub</a></li>
+            </ul>
+        </section>
+        <section id="databases">
+            <h2>Enhancement Three: Databases</h2>
+            <h3>Travlr Getaways</h3>
+            <p>Node.js · Express · Angular · MongoDB · Mongoose</p>
+            <h3>Artifact Description</h3>
+            <p>Originally developed during CS 465, Travlr Getaways is a full-stack travel website. The public site displays travel packages, and the administrative application supports managing trip records with JWT authentication.</p>
+            <h3>Enhancement Highlights</h3>
+            <ul>
+                <li>Added Mongoose schema validation for required fields, lengths, and trimmed values.</li>
+                <li>Created a unique MongoDB index on trip codes and verified duplicate prevention.</li>
+                <li>Added trip-name searching, pagination, and improved API error responses.</li>
+                <li>Preserved the original trips endpoint for compatibility.</li>
+                <li>Compared indexed query behavior with a forced collection scan.</li>
+                <li>Documented index initialization and verified the script against the existing local database.</li>
+            </ul>
+            <details open>
+                <summary>Enhancement narrative – web version</summary>
+                <h3>Why I Selected the Artifact</h3>
+                <p>I chose Travlr Getaways because its frontend, API, and database were already communicating. I wanted to improve data integrity and give users more useful query options without breaking the existing Angular application. Invalid trip information now returns HTTP 400, while duplicate trip codes return HTTP 409. Optional search and pagination extend the original endpoint.</p>
+                <h3>Database Testing and Evidence</h3>
+                <p>During testing, I discovered two records with the code TEST01. I backed up the collection, corrected one test record to TEST02, and created a unique index on the code field. A duplicate insertion was then rejected with MongoDB error E11000.</p>
+                <div class="table-wrap" role="region" aria-label="Database query comparison" tabindex="0">
+                    <table>
+                        <caption>Query execution statistics for trip code GR01</caption>
+                        <thead><tr><th scope="col">Measurement</th><th scope="col">Indexed lookup</th><th scope="col">Forced scan</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Plan</th><td>EXPRESS_IXSCAN</td><td>COLLSCAN</td></tr>
+                            <tr><th scope="row">Documents examined</th><td class="num">1</td><td class="num">5</td></tr>
+                            <tr><th scope="row">Index keys examined</th><td class="num">1</td><td class="num">0</td></tr>
+                            <tr><th scope="row">Execution time</th><td class="num">2 ms</td><td class="num">1 ms</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>The index reduced the number of documents examined from five to one. Because this was a small dataset, the recorded times do not establish an execution-time improvement.</p>
+                <h3>Instructor Feedback and Reproducibility</h3>
+                <p>After receiving instructor feedback, I updated ENHANCEMENT_README.md to make creating and verifying the unique trip code index part of the setup process. I reran <code>node database-scripts/create-index.js</code> and confirmed with MongoDB Shell that the existing database contained the <code>unique_trip_code</code> index with <code>unique: true</code>. The enhanced project includes the initialization script, setup instructions, and verification evidence. I have not verified a completely fresh installation.</p>
+                <h3>Learning, Security, and Course Outcomes</h3>
+                <p>I learned that schema declarations alone do not prove existing database records are protected. Testing the actual database and checking its indexes were necessary to confirm the improvement. I also reviewed the project dependencies and documented risks that remain.</p>
+                <p>This enhancement supports outcomes three and four through database constraints, query evaluation, and implementation. Technical documentation supports outcome two, and incorporating feedback into reproducible setup instructions supports outcome one. Validation, JWT authentication, and dependency reviews support outcome five.</p>
+                <p class="note"><strong>Security limitation:</strong> The dependency audit decreased from 15 reported vulnerabilities to four remaining critical findings associated with the older HBS/Handlebars dependency chain. The local development database also lacks access controls. This application is intended for local demonstration only and should not be publicly deployed until these issues are addressed.</p>
+            </details>
+            <h3>Artifact Files</h3>
+            <ul class="project-links">
+                <li><a href="Databases/CS499_Milestone4_Submission_Webber.zip">Download Original and Enhanced Artifacts (ZIP)</a></li>
+                <li><a href="Databases/CS499_Milestone_Four_Travlr_Narrative_Webber.docx">Download Enhancement Three Narrative (Word)</a></li>
+                <li><a href="https://github.com/mwebb54/mwebb54.github.io/tree/main/Databases">View Enhancement Three files on GitHub</a></li>
+            </ul>
+        </section>
         <section id="code-review">
             <h2>CS 499 Code Review</h2>
-
-            <p>
-                This code review covers three projects I completed
-                during my Computer Science program at Southern
-                New Hampshire University. In the video, I explain
-                how the original projects worked, identify areas
-                that could be improved, and discuss the changes
-                I planned for my CS 499 enhancements.
-            </p>
-
-            <video controls
-                   style="width: 100%; border-radius: 8px;"
-                   preload="metadata">
-                <source src="Videos/CS499%20Code%20Review.mp4"
-                        type="video/mp4">
+            <p>This code review covers three projects I completed during my Computer Science program at Southern New Hampshire University. In the video, I explain how the original projects worked, identify areas that could be improved, and discuss the changes I planned for my CS 499 enhancements.</p>
+            <video controls preload="metadata">
+                <source src="Videos/CS499%20Code%20Review.mp4" type="video/mp4">
                 Your browser does not support HTML video.
             </video>
+            <p><a href="Videos/CS499%20Code%20Review.mp4">Open or download the code review video (MP4)</a></p>
         </section>
-
+        <section id="acknowledgment">
+            <h2>AI Usage Acknowledgment</h2>
+            <p>I used OpenAI's ChatGPT to assist with brainstorming, organizing, drafting, reviewing, troubleshooting, and formatting this portfolio. The project descriptions, reflections, and results are based on my coursework, artifacts, testing, and instructor feedback.</p>
+        </section>
     </main>
+    <footer>
+        <p>Matthew Webber | CS 499 Computer Science Capstone</p>
+        <p><a href="https://github.com/mwebb54/mwebb54.github.io">View portfolio repository</a> &nbsp; | &nbsp; <a href="#top">Back to top</a></p>
+    </footer>
 </body>
 </html>
